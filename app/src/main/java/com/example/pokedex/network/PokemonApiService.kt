@@ -1,4 +1,4 @@
-package com.example.pokedex.api
+package com.example.pokedex.network
 
 import com.example.pokedex.model.Pokemon
 import retrofit2.Call

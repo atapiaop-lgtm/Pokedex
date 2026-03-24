@@ -1,6 +1,6 @@
 package com.example.pokedex.network
 
-import com.example.pokedex.api.PokemonApiService
+import com.example.pokedex.network.PokemonApiService
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 

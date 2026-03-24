@@ -1,5 +1,6 @@
 package com.example.pokedex.repository
 
+import android.util.Log
 import com.example.pokedex.network.PokemonApiService
 import com.example.pokedex.model.Pokemon
 import com.example.pokedex.model.PokemonDao
@@ -9,7 +10,7 @@ class PokemonRepository(
     private val dao: PokemonDao
 ) {
 
-    suspend fun getPokemonById(id: Int): Pokemon? {
+    fun getPokemonById(id: Int): Pokemon? {
         return try {
             val response = api.getPokemon(id).execute()
 
@@ -26,6 +27,7 @@ class PokemonRepository(
             }
 
         } catch (e: Exception) {
+            Log.e("PokemonRepository", "Error obteniendo Pokémon", e)
             null
         }
     }
